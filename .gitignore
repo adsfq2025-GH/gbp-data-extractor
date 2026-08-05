@@ -1,0 +1,12 @@
+# Credentials — never commit these
+client_secret.json
+token.json
+
+# Client data exports
+exports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
